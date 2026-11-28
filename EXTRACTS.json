@@ -1,0 +1,147 @@
+{
+  "description": "Selected existing output fields. Array indices start at zero. Each source record is identified by its SHA-256.",
+  "records": [
+    {
+      "record": "B/outputs/algebra.json",
+      "sha256": "4201de29cd28c8e2137b9508ad9848e7d68798f14e04c92c4bf6841801c06678",
+      "fields": {
+        "C1": [
+          {
+            "mode": "constant_w",
+            "residual_e1e4": 2.0626459114898973e-09,
+            "residual_e2e4": 8.251123599010935e-09,
+            "ratio": 4.000261776899437,
+            "pass": true
+          },
+          {
+            "mode": "CPL",
+            "residual_e1e4": 1.2304302853049858e-09,
+            "residual_e2e4": 4.921924860558434e-09,
+            "ratio": 4.000165567558701,
+            "pass": true
+          },
+          {
+            "mode": "mass",
+            "residual_e1e4": 2.1597043491216748e-10,
+            "residual_e2e4": 8.638951522053255e-10,
+            "ratio": 4.000062103670167,
+            "pass": true
+          }
+        ],
+        "C3_local_counterexample": {
+          "rho_phi": 1.0,
+          "K": 0.1,
+          "V": 0.9,
+          "delta_rho_DM": -0.05,
+          "rho_eff": 0.95,
+          "w_eff": -0.8421052631578948,
+          "A_ratio_example_with_rhoCDM1": 0.95
+        },
+        "table_rows/0/total": "-14.48",
+        "table_rows/0/delta_N": 3,
+        "table_rows/0/dataset": "Dovekie"
+      }
+    },
+    {
+      "record": "B/outputs/summary.json",
+      "sha256": "06ab743ebc30e23ed585914b76feaf013f96c928637a2172910b3eeee03cf0d0",
+      "fields": {
+        "defined_records": 65,
+        "box_comparisons": {
+          "z_cross": {
+            "target": 0.3,
+            "target_half_unit": 0.05,
+            "box_min": 0.3124386946443043,
+            "box_max": 0.38446657416682806,
+            "target_inside_widened_corner_range": true,
+            "miss": 0.0,
+            "miss_in_box_halfwidths": 0.0,
+            "all_65_defined": true
+          },
+          "w_today": {
+            "target": -0.7,
+            "target_half_unit": 0.05,
+            "box_min": -0.7442007702971017,
+            "box_max": -0.49766394706494527,
+            "target_inside_widened_corner_range": true,
+            "miss": 0.0,
+            "miss_in_box_halfwidths": 0.0,
+            "all_65_defined": true
+          },
+          "w0": {
+            "target": -0.87,
+            "target_half_unit": 0.005,
+            "box_min": -0.8843978111123272,
+            "box_max": -0.7428302704613903,
+            "target_inside_widened_corner_range": true,
+            "miss": 0.0,
+            "miss_in_box_halfwidths": 0.0,
+            "all_65_defined": true
+          },
+          "wa": {
+            "target": -0.36,
+            "target_half_unit": 0.005,
+            "box_min": -0.6655533350622967,
+            "box_max": -0.31877846381082087,
+            "target_inside_widened_corner_range": true,
+            "miss": 0.0,
+            "miss_in_box_halfwidths": 0.0,
+            "all_65_defined": true
+          },
+          "f_EDE_peak": {
+            "target": 0.0076,
+            "target_half_unit": 5e-05,
+            "box_min": 0.0073858795158888895,
+            "box_max": 0.008049435818910752,
+            "target_inside_widened_corner_range": true,
+            "miss": 0.0,
+            "miss_in_box_halfwidths": 0.0,
+            "all_65_defined": true
+          },
+          "z_EDE_peak": {
+            "target": 3500,
+            "target_half_unit": 250,
+            "box_min": 3235.8231466123393,
+            "box_max": 3704.9684728622406,
+            "target_inside_widened_corner_range": true,
+            "miss": 0.0,
+            "miss_in_box_halfwidths": 0.0,
+            "all_65_defined": true
+          }
+        }
+      }
+    },
+    {
+      "record": "A/checks/out/c6_c7.json",
+      "sha256": "7c05091f87c9ab1f6f0c232f38a6d19e340a1c586ca007e98e7cd77e2f8a8aa9",
+      "fields": {
+        "controls": {
+          "K1_max_rel_dH": 1.7763568394002505e-15,
+          "K2_max_dA": 0.0,
+          "K2_max_weff_plus_1": 2.220446049250313e-16,
+          "K3_max_rel_conservation": 2.5912147442875648e-09,
+          "K4_max_abs_dw": 8.314311187973544e-06,
+          "K5_changes": {
+            "z_release": 251.0561488817475,
+            "A_zstar": -4.5373493828826383e-07,
+            "weff_today": -4.0574529035830587e-05,
+            "cpl_w0": -2.5427784511533602e-05,
+            "cpl_wa": 6.120608462967247e-05,
+            "fEDE_peak": -5.37655802454115e-07,
+            "z_EDE": 0.1980743308477031,
+            "rhoEDE_slope": null,
+            "posthoc_rhoEDE_slope_direct": 9.895846762475458e-06
+          },
+          "K5_crossings": [
+            [
+              0.3644138919964569
+            ],
+            [
+              0.364401299643811
+            ]
+          ]
+        }
+      }
+    }
+  ]
+}
